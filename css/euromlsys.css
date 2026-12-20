@@ -26,6 +26,10 @@
   padding: 20px 0 0 0;
 }
 
+ul.list {
+  margin-bottom: 1.4em;
+}
+
 ul.list li {
   font-size: 1.6em;
   line-height: 1.4em;
@@ -53,11 +57,11 @@ h1.logo-name {
 }
 
 .header {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url('../img/cover.jpg');
+  background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)), url('../img/cover.jpg');
   background-color: #2b2b2b;
   background-repeat: no-repeat;
-  background-position: center center;
-  background-size: 100% auto;
+  background-position: center top;
+  background-size: cover;
 }
 
 .section {
